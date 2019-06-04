@@ -4,7 +4,7 @@
 
 	- wierzchołek początkowy
 	- wierzchołek końcowy 	
-        - waga ścieżki 
+	- waga ścieżki 
 
 	> W jednej linii może być opisana tylko jedno połączenie
 
