@@ -5,8 +5,8 @@
 	- wierzchołek początkowy
 	- wierzchołek końcowy 	
 	- waga ścieżki
-
-
+<br\>
+br/>
 	> W jednej linii może być opisana tylko jedno połączenie
 	
 	> Po wprowadzeniu wartości , wszystkie dane zostaną sprawdzone a ilość poprawnych połączeń 
