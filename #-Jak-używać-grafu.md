@@ -14,7 +14,3 @@
 4. Wciskając spację można **zamroźić** graf.
 5. Algorytm oblicza **najlepszą drogę** , pod polem wprowadzania wypisze punkty przez które przechodzi oraz koszt pokonania tej drogi. Na grafie jest ona zaznaczona kolorem zielonym.
 
-# O grafie
-Dane wprowadzania są w formacie TSV ( Tab-Separated Values ) i są one odrazu parsowane.
-Za parsowanie jak i za algorytm grafu odpowiada stworzony przez firme Microsoft TypeScript który jest nadzbiorem JavyScript.
-Za dynamiczną wizualizację grafu odpowiedzialna jest biblioteka 3Djs.
