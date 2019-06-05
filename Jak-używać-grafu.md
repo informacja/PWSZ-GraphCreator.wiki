@@ -6,7 +6,7 @@
 	- wierzchołek końcowy 	
 	- waga ścieżki 
 
-	> W jednej linii może być opisana tylko jedno połączenie
+	> W jednej linii może być opisane tylko jedno połączenie
 
 	> Po wprowadzeniu wartości , wszystkie dane zostaną sprawdzone a ilość poprawnych połączeń 
 	zostanie wypisana nad polem wprowadzania
